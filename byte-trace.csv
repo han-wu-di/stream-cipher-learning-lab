@@ -1,0 +1,10 @@
+position,plaintext_hex,keystream_hex,ciphertext_hex
+1,50,EB,BB
+2,6C,9F,F3
+3,61,77,16
+4,69,81,E8
+5,6E,B7,D9
+6,74,34,40
+7,65,CA,AF
+8,78,72,0A
+9,74,A7,D3
